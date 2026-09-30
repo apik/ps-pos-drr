@@ -1,0 +1,12 @@
+# Delta=det(p_i.p_j), Delta_max=1/800000 at q^2=1.
+# Angular prefactor removed; kernel (Delta/Delta_max)^((d-6)/2).
+# Overall d-independent constants omitted (they cancel in X).
+prefactor 1
+power 800000 1/2 -3
+gamma 1/2 -1 5
+gamma 1/2 -1/2 1
+gamma 1/2 -1 1
+gamma 1/2 -3/2 1
+gamma 1/2 -2 1
+gamma 2 -4 -1
+gamma 5/2 -5 -1

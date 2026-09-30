@@ -1,0 +1,8 @@
+# G=det(B), B_ij=2 kTi.kTj; G_max=1/5832.
+# Kernel (G/G_max)^((d-6)/2).
+prefactor 1
+power 2 1/2 0
+power 5832 1/2 -3
+gamma 1/2 -1 4
+gamma 1 -4 1
+gamma 3 -6 -1
